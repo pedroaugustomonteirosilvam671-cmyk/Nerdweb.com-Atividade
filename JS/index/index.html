@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova AI 2026 | Hackathon de Inteligência Artificial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <div class="brand">
+                <h1>TechNova <span>AI 2026</span></h1>
+                <p>O futuro da inteligência artificial construído em 24 horas.</p>
+            </div>
+            <nav aria-label="Navegação principal">
+                <a href="#programacao">Programação</a>
+                <a href="#pre-registro" class="btn-nav">Inscrever-se</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <span class="badge">Edição Presencial • Vagas Limitadas</span>
+                <h2>Construindo a Próxima Geração de Agentes Autônomos</h2>
+                <p class="hero-subtitle">Reúna sua equipe, resolva desafios reais e apresente suas soluções para líderes da indústria de tecnologia.</p>
+
+                <div class="event-details">
+                    <div class="detail-item">
+                        <strong>Data</strong>
+                        <time datetime="2026-12-15">15 de dezembro de 2026</time>
+                    </div>
+                    <div class="detail-item">
+                        <strong>Horário</strong>
+                        <span>09:00 às 21:00</span>
+                    </div>
+                    <div class="detail-item">
+                        <strong>Local</strong>
+                        <span>Centro de Convenções TechNova, Auditório Principal</span>
+                    </div>
+                </div>
+
+                <a href="#pre-registro" class="btn-primary">Garantir Pré-Registro</a>
+            </div>
+        </section>
+
+        <section id="programacao" class="schedule-section">
+            <div class="container">
+                <header class="section-header">
+                    <h2>Programação & Trilhas</h2>
+                    <p>Escolha sua especialidade e acompanhe os marcos principais do evento.</p>
+                </header>
+
+                <div class="cards-grid">
+                    <article class="card">
+                        <span class="card-time">10:00 - 12:00</span>
+                        <h3>Desenvolvimento Web</h3>
+                        <p>Arquitetura de aplicações modernas, integração de APIs de IA em tempo real e performance em borda (Edge Computing).</p>
+                    </article>
+
+                    <article class="card highlight">
+                        <span class="card-time">14:00 - 16:00</span>
+                        <h3>Inteligência Artificial</h3>
+                        <p>Orquestração de modelos fundacionais, RAG avançado, fine-tuning eficiente e avaliação de sistemas autônomos.</p>
+                    </article>
+
+                    <article class="card">
+                        <span class="card-time">17:00 - 19:00</span>
+                        <h3>UI/UX Design</h3>
+                        <p>Interfaces adaptativas, design de interação conversacional, acessibilidade e prototipagem orientada a dados.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="pre-registro" class="register-section">
+            <div class="container">
+                <div class="form-wrapper">
+                    <header class="section-header">
+                        <h2>Pré-Registro</h2>
+                        <p>Preencha seus dados para receber o edital completo e garantir prioridade na seleção.</p>
+                    </header>
+
+                    <form id="form-preregistro">
+                        <div class="form-group">
+                            <label for="nome">Nome Completo</label>
+                            <input type="text" id="nome" name="nome" placeholder="Ex: Ana Beatriz Silva" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="ana@exemplo.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="trilha">Trilha de Interesse</label>
+                            <select id="trilha" name="trilha" required>
+                                <option value="" disabled selected>Selecione uma trilha...</option>
+                                <option value="Desenvolvimento Web">Desenvolvimento Web</option>
+                                <option value="Inteligência Artificial">Inteligência Artificial</option>
+                                <option value="UI/UX Design">UI/UX Design</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn-submit">Confirmar Pré-Registro</button>
+                        <p id="feedback-msg" class="feedback" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 TechNova AI. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

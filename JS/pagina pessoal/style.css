@@ -1,0 +1,150 @@
+/* Configurações gerais */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #12151e;
+    color: #e6e8f0;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #1e2436;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 4px solid #00b4d8;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 32px;
+}
+
+/* Menu de navegação */
+nav {
+    background-color: #161a26;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+/* Efeito ao passar o mouse */
+nav a:hover {
+    color: #00b4d8;
+}
+
+/* Conteúdo principal */
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* Seções */
+section {
+    background-color: #1c2130;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+h2 {
+    color: #00b4d8;
+    margin-top: 0;
+    border-bottom: 1px solid #2e364f;
+    padding-bottom: 8px;
+}
+
+/* Artigos de notícias */
+.noticia {
+    background-color: #252b3d;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-left: 4px solid #f77f00;
+    border-radius: 6px;
+}
+
+.noticia h3 {
+    margin-top: 0;
+    color: #fcbf49;
+}
+
+/* Listas */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Flexbox para a galeria */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.card {
+    background-color: #252b3d;
+    padding: 15px;
+    border: 2px solid #363f59;
+    border-radius: 10px;
+    text-align: center;
+    width: 380px;
+}
+
+/* Imagens */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Rodapé */
+footer {
+    background-color: #1e2436;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    main {
+        padding: 10px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
